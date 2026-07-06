@@ -1,0 +1,4 @@
+pandas==1.4.3
+numpy==1.23.5
+SQLAlchemy==2.0.51
+urllib3==2.2.1
