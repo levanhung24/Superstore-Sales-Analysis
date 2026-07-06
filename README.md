@@ -3,7 +3,7 @@
 
 Dự án phân tích dữ liệu bán hàng toàn diện (End-to-End) sử dụng SQL Server và Power BI.
 
-## 🛠 Tech Stack
+## Tech Stack
 - **SQL Server:** Làm sạch dữ liệu, tạo bảng Fact/Dim (Star Schema), tính toán RFM.
 - **Power BI:** Trực quan hóa dữ liệu (Dashboard), DAX cho các chỉ số KPI.
 - **Python:** Xử lý dữ liệu thô.
