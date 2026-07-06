@@ -27,6 +27,6 @@ Dự án phân tích dữ liệu bán hàng toàn diện (End-to-End) sử dụn
 - `/Dashboard`: File `.pbix` hoàn thiện.
 - `/Reports`: Báo cáo phân tích chi tiết (PDF).
 
-## 💡 Insights
+## Insights
 - Nhóm khách hàng "Champions" đóng góp doanh thu chủ lực.
 - Phương thức "Standard Class" có thời gian giao hàng trung bình là 4 ngày.
